@@ -1,0 +1,12 @@
+{
+  "key.stormarena.punch": "Удар",
+  "key.stormarena.block": "Блок",
+  "key.stormarena.dash": "Рывок",
+  "key.stormarena.awaken": "Пробуждение",
+  "key.stormarena.skill1": "Выпад молнии",
+  "key.stormarena.skill2": "Шквал",
+  "key.stormarena.skill3": "Удар в небо",
+  "key.stormarena.skill4": "Громовой удар",
+  "category.stormarena": "Storm Arena",
+  "hud.stormarena.combo": "Комбо %s"
+}

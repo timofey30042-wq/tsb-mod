@@ -1,0 +1,12 @@
+{
+  "key.stormarena.punch": "Punch",
+  "key.stormarena.block": "Block",
+  "key.stormarena.dash": "Dash",
+  "key.stormarena.awaken": "Awakening",
+  "key.stormarena.skill1": "Lightning Lunge",
+  "key.stormarena.skill2": "Flurry",
+  "key.stormarena.skill3": "Skyward Fist",
+  "key.stormarena.skill4": "Thunder Slam",
+  "category.stormarena": "Storm Arena",
+  "hud.stormarena.combo": "Combo %s"
+}

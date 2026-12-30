@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "stormarena",
+  "version": "0.1.0",
+  "name": "Storm Arena",
+  "description": "Original battlegrounds-style combat mod.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.stormarena.StormArena"],
+    "client": ["com.stormarena.client.StormArenaClient"]
+  },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}
